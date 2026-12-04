@@ -3,7 +3,7 @@
 # 👨‍💻 About Me
 
 🎓 MCA Student
-💻 Java Full Stack Developer
+💻 Full Stack Developer
 🌱 Currently Building: Proxiva
 📍 Pune, Maharashtra, India
 
@@ -13,6 +13,7 @@
 
 - Java
 - Spring Boot
+- C#
 - MySQL
 - JDBC
 - REST API
@@ -38,7 +39,7 @@ Healthcare & Ambulance Management System which help to persons who is nedd immed
 
 # 🎯 Career Goal
 
-To become a skilled Java Full Stack Developer and build scalable web applications. Backend work and how the technology can work. seeking knowledge of dynamic web site and make it user friendly. 
+To become a skilled Full Stack Developer and build scalable web applications. Backend work and how the technology can work. seeking knowledge of dynamic web site and make it user friendly. 
 
 ---
 
